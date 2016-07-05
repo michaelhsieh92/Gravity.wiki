@@ -58,23 +58,26 @@ Game Design Document
 #### Week 1
 _planing your game_
 * [goals for the week]
+Get the layout of Gravity all set out.
+Find out what parts are required to get the game working.
 
 #### Week 2
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
+Put pieces of the game together
 
 #### Week 3
 * [goals for the week]
-
+Make game function better
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
-
+Finish the game
 #### Week 5
 _starting the polish_
 * [goals for the week]
-
+Make the game look better with aesthetics
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
-
+Done with polishing and finding good pitch
 [Back to top ^](#)
