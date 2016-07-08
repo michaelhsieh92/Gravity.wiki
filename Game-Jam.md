@@ -21,13 +21,13 @@
 Single tap game to reach high score
 #### Objective
 [explain the goal of the game]
-Achieve high score
+Survive for as long as possible
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
-Player taps the middle circle when size matches
+Player drags ball to avoid the other balls
 #### Level Design
 [describe what a typical level or puzzle would look like]
-Circle in the center, many other circles of different sizes bouncing around
+Balls bounce around the screen while you are a small ball avoiding them
 [Back to top ^](#)
 
 ---
@@ -36,13 +36,14 @@ Circle in the center, many other circles of different sizes bouncing around
 
 #### Scenes
 * [list the different scenes/screens used in the game]
-
+just a plain white background
 #### Controls/Input
 [describe the control scheme used in the game]
-
+Drag the ball around by clicking and moving cursor
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
+didbegincontact dictates the other balls touching your ball ( ͡° ͜ʖ ͡°)( ͡° ͜ʖ ͡°)( ͡° ͜ʖ ͡°)
 * SKS
   * [list SKS files you will need to create]
 
