@@ -23,13 +23,20 @@ Game Design Document
 
 #### Objective
 [explain the goal of the game]
-
+Go through as many rings as possible.
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
+When the ball goes through the ring, player has to tap the screen or else the ring will get permanently smaller.
+Player loses when he/she misses a ring completely.
+Once ring gets smaller, it is able to move side to side.
+Player tilts the phone to control the ball 
+
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
+It starts off with a ring that can't be missed by going through but can be missed by tap. From there, the size of the rings is determined by the accuracy of the player's tapping.
 
+Rings can move side to side after they get smaller.
 [Back to top ^](#)
 
 ---
@@ -38,13 +45,14 @@ Game Design Document
 
 #### Scenes
 * [list the different scenes/screens used in the game]
-
+Title, Gameplay, and Restart
 #### Controls/Input
 [describe the control scheme used in the game]
-
+Tilting, tapping
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
+
 * SKS
   * [list SKS files you will need to create]
 
@@ -58,7 +66,7 @@ Game Design Document
 #### Week 1
 _planing your game_
 * [goals for the week]
-Get the layout of Gravity all set out.
+Get the layout of 9.81 all set out.
 Find out what parts are required to get the game working.
 
 #### Week 2
