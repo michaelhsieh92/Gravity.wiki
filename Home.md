@@ -73,6 +73,10 @@ Find out what parts are required to get the game working.
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 Put pieces of the game together
+still need to do:
+implement ring movement = 1 day
+implement accelerometer = 2 day
+
 
 #### Week 3
 * [goals for the week]
