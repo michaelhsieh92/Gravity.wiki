@@ -74,9 +74,9 @@ _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 Put pieces of the game together
 still need to do:
-implement ring movement = 1 day
 implement accelerometer = 2 day
-
+implement lose condition = 3 hours
+implement ring movement = 1 day
 
 #### Week 3
 * [goals for the week]
